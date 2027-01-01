@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DuoBCS</title>
+<style>
+:root{--bg:#f3f6f4;--card:#fff;--ink:#14241d;--line:#c9d5ce;--acc:#006a4e;--bad:#b3261e;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#101713;--card:#18231d;--ink:#e6efe9;--line:#34453b;--acc:#52c7a0;--bad:#ff8a80}}
+body{font:16px/1.6 "Noto Sans Bengali",system-ui,sans-serif;background:var(--bg);color:var(--ink);max-width:760px;margin:auto;padding:1rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem;border-bottom:3px solid var(--acc);padding-bottom:.6rem}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.35rem .7rem;margin:.2rem 0}
+button{cursor:pointer;border-color:var(--acc)}textarea{width:100%;box-sizing:border-box;min-height:12rem}
+.q{background:var(--card);border:1px solid var(--line);padding:.8rem;margin:.8rem 0;white-space:pre-wrap}
+label{display:block}.bad{color:var(--bad)}.ok{color:var(--acc)}#msg{white-space:pre-wrap}
+</style></head><body>
+<h1>DuoBCS</h1><nav id="nav" hidden></nav><p id="msg" class="bad" role="status"></p><main id="app"></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="config.js"></script><script src="app.js"></script></body></html>

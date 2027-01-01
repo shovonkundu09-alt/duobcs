@@ -1,0 +1,33 @@
+# Secrets & local environment files
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# Local backups, exports, and raw study dumps
+backups/
+exports/
+archive/
+*.bak
+*.zip
+*.pdf
+local-*.json
+*-backup.json
+
+# OS & dual-boot/filesystem clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Editor & Python/Node leftovers (in case you add tooling later)
+.vscode/*
+!.vscode/extensions.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/

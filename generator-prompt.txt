@@ -1,0 +1,7 @@
+From my attached notes, output ONLY raw UTF-8 JSON (no code fences, no commentary), shaped exactly like sample-pack.json.
+Rules: schema_version "2.0"; unique pack_id (my initials + date + time); date dd/mm/yyyy; mode_tag FULL or MIN; no owner field.
+Keep Bangla as Bangla. subject must be exactly one of:
+বাংলা | ইংরেজি | বাংলাদেশ বিষয়াবলি | আন্তর্জাতিক বিষয়াবলি | গাণিতিক যুক্তি | সাধারণ বিজ্ঞান | কম্পিউটার ও তথ্য প্রযুক্তি | মানসিক দক্ষতা | নৈতিকতা, মূল্যবোধ ও সু-শাসন | ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা
+Every MCQ: id, subject, topic, question, options A-D, answer, short explanation, trap_tag, source{doc,locator,excerpt,confidence}.
+confidence is "verified" only if my attachment states it; never invent citations.
+Written questions go in written_items: id, subject, topic, prompt, model_answer_md, source. Notes go in study_notes_md without answer letters.
